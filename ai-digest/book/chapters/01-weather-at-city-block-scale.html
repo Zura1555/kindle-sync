@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Weather at city-block scale</title></head>
+<body>
+<div style="line-height: 1.3">
+<h1>Weather at city-block scale</h1>
+<p><small>December 8, 2026 · 1 of 2</small></p>
+<p>Cold air settles in a valley while the hillside stays warmer. One temperature for the whole area hides that difference.</p>
+<figure>
+  <img src="../assets/01-vernier.jpg" style="width: 85%" alt="A magnifying glass reveals houses and a river in a mountain valley.">
+  <figcaption>The zoom is a metaphor. The extra detail is estimated.</figcaption>
+</figure>
+<p>Ai2’s Vernier refines a U.S. forecast from squares 3 kilometers wide to squares 100 meters wide. That’s <em>downscaling</em>: adding local detail to a broad forecast.</p>
+<div class="key-insight"><strong>Why it matters.</strong> Growers might one day see which fields face frost first. For now, rely on official forecasts and local sensors.</div>
+
+<h2 style="break-before: page; margin-top: 0">More detail, still a forecast</h2>
+<p><small>December 8, 2026 · 2 of 2</small></p>
+<p>Think of Vernier as a local guide. It uses physics to guess how the land changes the forecast, then corrects that guess using patterns learned from weather stations.</p>
+<figure>
+  <svg viewBox="0 0 300 82" width="100%" role="img" aria-label="A regional forecast goes through a terrain-based first guess, then an AI correction produces a local forecast.">
+    <rect x="1" y="11" width="87" height="59" rx="4" fill="#fff" stroke="#333" stroke-width="2"/>
+    <rect x="106" y="11" width="88" height="59" rx="4" fill="#eee" stroke="#333" stroke-width="2"/>
+    <rect x="212" y="11" width="87" height="59" rx="4" fill="#ddd" stroke="#333" stroke-width="2"/>
+    <path d="M89 40 H103 M98 36 L103 40 L98 44 M195 40 H209 M204 36 L209 40 L204 44" fill="none" stroke="#222" stroke-width="2"/>
+    <g font-family="Georgia, serif" font-size="12" text-anchor="middle" fill="#111">
+      <text x="44" y="35">Regional</text><text x="44" y="51">forecast</text>
+      <text x="150" y="35">Terrain</text><text x="150" y="51">first guess</text>
+      <text x="255" y="35">Local</text><text x="255" y="51">forecast</text>
+    </g>
+  </svg>
+  <figcaption>The AI corrects a first guess based on the terrain.</figcaption>
+</figure>
+<p>Vernier estimates near-ground wind, temperature and <em>dew point</em>, a measure of moisture. <a href="https://arxiv.org/abs/2611.39922">Ai2 reports</a> 59% lower wind-speed error than the original forecast at stations it hadn’t trained on. No one measured every square.</p>
+<div class="key-insight"><strong>Why it matters.</strong> Weather-data builders can try this research tool. Check it against local readings before trusting a finer map.</div>
+</div>
+</body>
+</html>
